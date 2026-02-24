@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "skills": {
+    "ai-elements": {
+      "source": "vercel/ai-elements",
+      "sourceType": "github",
+      "computedHash": "fb5f5a85b48db9b410595b02b84fdf48f7299b9f8e1dcd5964001fb3d9705808"
+    },
+    "ai-sdk": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "58ce68f628890c3925aea2b5435a649251ac182057541045c68fc19a27aaa0ec"
+    },
+    "clean-code": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "621729bdca70f20330723d0fa8650dfef1ceb8eef1e40697df302736c4c88133"
+    },
+    "frontend-design": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "e8118284a6365753790d44bb2758a6032b3af27fa84696428d9233f2be0f4e78"
+    },
+    "interface-design": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "d004c5e5e2e7132e1d64e9c2a339db7f7aaa69053a5c19cddc210dd35dd6fff5"
+    },
+    "next-best-practices": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "515ba75178bd44875812d9a560bdf14651f86709f89cf1d4f209638e879807f3"
+    },
+    "next-cache-components": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "a94b83ddcd2ff1c30722577f693b1bfe32f2e1a83abdd6c08c2d6cc6753b53c8"
+    },
+    "tanstack-ai": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "91c13e2693a772db94c4ac35a4ae9bd190c0d4a61dc59df44ae41bb0dc49db76"
+    },
+    "vercel-composition-patterns": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "f98931159fa9c7fed043bcd18a891a46dcf89ababa38df13a4c5b7b30dc0ce07"
+    },
+    "vercel-react-best-practices": {
+      "source": "fellipeutaka/leon",
+      "sourceType": "github",
+      "computedHash": "4365be772fd3b41994a72ad478472c6d680678e7f3859860ab010e9c46e48ee0"
+    }
+  }
+}
